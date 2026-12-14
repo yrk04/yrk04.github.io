@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yara Khalifeh Portfolio</title>
+<meta name="claude:search" content="A personal digital portfolio website for a computer science and engineering student, laid out like a metro line map with coloured routes for each section. Visitors read about the final year project, an internship, course projects, highlights and reflections on learning and growth. It resembles an e-portfolio or personal CV site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111,#eef0f3);--mute:light-dark(#555,#a9b0ba);--line:light-dark(#e6e8ec,#262b33);--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a;--card:light-dark(#f6f7f9,#161a21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em}h2{font-size:clamp(30px,5vw,46px);font-weight:800}h3{font-size:21px;font-weight:800}
+p{max-width:70ch}a{color:var(--blue)}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:4px solid var(--ink)}
+nav .w{display:flex;gap:6px;align-items:center;padding-block:10px}
+nav b{font-weight:800;margin-right:auto;white-space:nowrap}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;padding:10px 12px;border-radius:22px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--card)}
+@media(max-width:900px){nav{position:static}nav b{display:none}}
+</style>
+<nav><div class="w scroll"><b>Yara Khalifeh</b>
+<a href="#about">About</a><a href="#fyp">Final Year Project</a><a href="#internship">Internship</a><a href="#projects">Projects</a><a href="#highlights">Highlights</a><a href="#growth">Reflection</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{padding:56px 0 40px;border:0}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,7vw,64px);font-weight:800}
+.hero .sub{font-size:20px;color:var(--mute)}
+.map{width:100%;height:auto}
+.map text{font:700 15px Figtree,sans-serif;fill:var(--ink)}
+.map circle{fill:var(--bg);stroke:var(--ink);stroke-width:5}
+@media(max-width:800px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero" id="about"><div class="w">
+<div>
+<h1>Yara Khalifeh</h1>
+<p class="sub">Computer Science and Engineering senior at the American University of Beirut, concentrating in cybersecurity. Graduating May 2027.</p>
+<p>I like work that changes from day to day: breaking into a test machine one week, reconstructing what happened on a disk image the next, then building the tool that saves a team hours. This portfolio follows the lines that brought me here (security, data and systems) and where they meet: my final year project, my internship at Atria Solutions, and the course projects in between.</p>
+<p>I plan to build my career in Lebanon, in offensive security, digital forensics and incident response, and cloud security.</p>
+</div>
+<svg class="map" viewBox="0 0 520 420" role="img" aria-label="Metro-style map of the portfolio sections">
+<path d="M40 60 H220 L300 140 V380" fill="none" stroke="#e6261f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 220 H300 L380 140 H490" fill="none" stroke="#0a5cff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120 380 V300 L200 220 H300 L380 300 H490" fill="none" stroke="#00a05a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M220 60 V140 L300 220" fill="none" stroke="#ffb400" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="40" cy="60" r="12"/><text x="22" y="36">Security</text>
+<circle cx="40" cy="220" r="12"/><text x="22" y="252">Data</text>
+<circle cx="120" cy="380" r="12"/><text x="140" y="386">Systems</text>
+<circle cx="300" cy="220" r="20"/><text x="312" y="262">Final Year Project</text>
+<circle cx="490" cy="140" r="12"/><text x="400" y="118">Internship</text>
+<circle cx="490" cy="300" r="12"/><text x="420" y="334">Career</text>
+<circle cx="220" cy="60" r="12"/><text x="236" y="36">Highlights</text>
+</svg>
+</div></section>
+
+<style>
+.tag{display:inline-block;font-size:14px;font-weight:600;padding:3px 12px;border-radius:20px;color:#fff;margin:0 6px 8px 0}
+.r{background:var(--red)}.b{background:var(--blue)}.g{background:var(--green)}.a{background:var(--amber);color:#111}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.box{background:var(--card);border-radius:14px;padding:24px}
+.box h3{margin-top:0}
+.steps{display:grid;gap:0;margin:24px 0;padding:0;list-style:none}
+.steps li{position:relative;padding:0 0 18px 34px;border-left:6px solid var(--bl,var(--green));margin-left:9px}
+.steps li:last-child{border-color:transparent}
+.steps li::before{content:"";position:absolute;left:-15px;top:2px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:5px solid var(--ink)}
+.refl{border-left:8px solid var(--ac,var(--green));padding:6px 0 6px 20px;margin-top:28px}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="fyp"><div class="w">
+<span class="tag g">Final Year Project</span><span class="tag b">Machine learning</span><span class="tag r">Privacy</span>
+<h2>Counting people in a room without ever seeing a face</h2>
+<p>Our team of four (Yara Khalifeh, Mira Khalil, Nazek Hasbini and Lana Fattal), advised by Prof. Ali Chehab, is building a low-cost, privacy-preserving occupancy system for MSFEA labs. A thermal sensor mounted on the ceiling sees only heat, not identities. An Arduino UNO Q processes the frames, a YOLO segmentation model finds the people in them, and a dashboard shows staff how full each lab is and where there is free space. The project runs across FYP I (Fall 2026) and FYP II (Spring 2027) and is part of an accelerator program.</p>
+<div class="two">
+<div>
+<h3>How the project took shape</h3>
+<ol class="steps">
+<li>Started as a secure smart building: intrusion detection for insecure building-automation protocols. My part was surveying the sensors, actuators and automation used in building management systems.</li>
+<li>The advisor redirected us toward occupancy sensing with an infrared camera and no RGB camera, so privacy is built into the hardware itself.</li>
+<li>We compared thermal arrays (Heimann HTPA 80x64, FLIR Lepton 3.5, MLX90640) and chose the MLX90640 for cost and resolution.</li>
+<li>We tested U-Net and YOLO on the public INFRADEL thermal dataset, using a by-day split so the model is never tested on the day it trained on. We moved forward with YOLO.</li>
+<li>I took on YOLO11 segmentation trained from unlabeled data, since recordings from our own labs will arrive unlabeled.</li>
+<li>Designed the labelling pipeline: record the empty room, subtract that background to expose warm blobs, correct them using noted head counts, check them in CVAT, and train on the result. Prof. Chehab approved the design, the pipeline and the dashboard.</li>
+<li>Delivered the fall report and the fall presentation in December 2026. Next: live recordings in a lab with the sensor at 3 m, then testing YOLO and U-Net on the real hardware.</li>
+</ol>
+</div>
+<div class="box">
+<h3>My contributions</h3>
+<p>Literature survey of building sensors and actuators, then of occupancy counting with PIR and infrared sensors. The YOLO11 segmentation-from-unlabeled-data track. Co-design of the background-subtraction labelling pipeline. Writing for the fall report and presentation.</p>
+<h3>Constraints we design for</h3>
+<p>Low cost, privacy by design, flat-floor labs of about 60 m² (two 30 m² modules), a 3 m mounting height, sensor overheating, and real recordings instead of synthetic data, as the advisor required.</p>
+</div>
+</div>
+<div class="refl" style="--ac:var(--green)">
+<h3>What I learned</h3>
+<p>The biggest lesson came early: a project's scope can change completely, and that is not failure. Moving from a security-focused BMS to thermal occupancy sensing felt like starting over. But my survey of building sensors became the base for the new direction, and the security mindset stayed with us as privacy-by-design. My machine learning course work, where I learned why a leaky train/test split inflates results, directly shaped how we split INFRADEL by day. Prof. Chehab's rejection of synthetic training data taught me to treat the people in the room, and the staff using the dashboard, as the real test of the system rather than a benchmark score. Working with three Computer and Communications Engineering teammates also showed me how much clearer a design becomes once it has to be explained to someone with a different background.</p>
+</div>
+</div></section>
+
+<section id="internship"><div class="w">
+<span class="tag b">Internship</span><span class="tag a">Cloud</span>
+<h2>Pricing a move to the cloud, one dependency at a time</h2>
+<p><b>Atria Solutions, Beirut Digital District</b> · Summer 2026 (June 15 – August 10), MSFEA–BDD Summer Innovation Program (EECE 500) · Supervisor: Joseph Francis</p>
+<p>With teammates Mira and Bahaa, I built a Cloud Migration Assessment Tool for VMware vCenter environments. It inventories virtual machines, maps how they talk to each other, and estimates what migrating them to AWS or Azure would cost. Mira owned the core architecture and inventory, Bahaa owned performance analytics and zombie-VM detection, and I owned application dependency mapping and cost estimation.</p>
+<div class="two">
+<div class="box">
+<h3>Dependency mapping</h3>
+<p>I parsed NetFlow v9 traffic with Scapy and a custom binary parser (FlowSet structure, templates, offsets). To separate real service ports from random ephemeral ones, I counted distinct peers per port. I found and fixed a bug where NAT address fields were being read as byte counts. The results appear as an interactive NetworkX/pyvis graph with hub detection and a filter for confirmed dependencies only.</p>
+</div>
+<div class="box">
+<h3>Cost estimation</h3>
+<p>I pulled public AWS and Azure price lists into PostgreSQL. The Streamlit cost page lets a user pick which VMs to migrate. It then prices egress for the dependencies that cross the cloud boundary, right-sizes compute across on-demand and 1- and 3-year reserved options, and adds storage, with a region selector and per-system schedules. Every figure has to reconcile by hand, because a reviewer audits it.</p>
+</div>
+</div>
+<p><b>Stack:</b> Python, pyVmomi, PostgreSQL in Docker, Streamlit, NetworkX, pyvis, Plotly, pandas. The code is kept in a private company repository.</p>
+<div class="refl" style="--ac:var(--blue)">
+<h3>What I learned</h3>
+<p>The cost model taught me that cost does not belong to a single dependency. It depends on where you draw the line between what moves and what stays. When I selected all 16 systems, egress dropped to zero because nothing crossed the boundary anymore, and that changed how I explained the tool to users. My networking and database courses became practical tools, but the habit I value most is verifying against real data before assuming anything: the NAT field bug looked like plausible numbers until I checked it. Working with a supervisor and an auditor showed me that a tool is only useful if someone else can trust and reproduce its numbers. The internship led to a part-time contract with Atria's managed services team for 2026–2027. There I now apply the same approach to a different question: how tools and AI can help network engineers do their work better, not replace them.</p>
+</div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:24px}
+.card{background:var(--card);border-radius:14px;padding:22px;border-top:8px solid var(--c)}
+.card p{font-size:16px;margin:.4em 0}
+.card .k{color:var(--mute);font-size:14px;font-weight:600}
+</style>
+<section id="projects"><div class="w">
+<span class="tag r">Projects</span>
+<h2>Projects across security, software and data</h2>
+<div class="grid" id="pg"></div>
+</div></section>
+
+<section id="highlights"><div class="w">
+<span class="tag a">Highlights</span>
+<h2>Highlights</h2>
+<div class="grid" id="hg"></div>
+</div></section>
+
+<section id="growth"><div class="w">
+<span class="tag g">Reflection</span>
+<h2>How I've grown, and where it goes next</h2>
+<div class="two">
+<div class="box">
+<h3>Strengths</h3>
+<p><b>Persistence on technical problems.</b> In the Theta CTF and the DFIR case, the answer came from going through one more log or one more registry key than felt necessary.</p>
+<p><b>Building tools other people use.</b> At Atria, the cost page had to make sense to a reviewer, not just to me.</p>
+<p><b>Learning across fields.</b> Security, networking, ML and operations research all show up in my FYP and internship work.</p>
+</div>
+<div class="box">
+<h3>Challenges</h3>
+<p><b>Too much at once.</b> I lose track when everything comes together, so I learned to break work into a systematic, step-by-step method: one command, check the output, then move on. That is now how I approach every forensic investigation and debugging session.</p>
+<p><b>Presenting.</b> Live demos and oral questioning, like the 60–70 minute DFIR case defence, push me. Preparing by walking through the whole case, not only my own part, is what made that demo go well.</p>
+</div>
+</div>
+<div class="refl" style="--ac:var(--red)">
+<h3>A lesson applied to a new situation</h3>
+<p>The habit of "verify against the data before you assume" started with NetFlow fields at Atria. I carried it into digital forensics, where every finding in our Case 3 report had to be backed by a second artifact. Then I carried it into the FYP, where we insisted on real lab recordings and a by-day data split instead of convenient but misleading shortcuts. The same discipline that keeps a cost estimate honest keeps a forensic timeline, and an ML accuracy number, honest too.</p>
+</div>
+<div class="refl" style="--ac:var(--blue)">
+<h3>Perspectives that shaped my decisions</h3>
+<p>Supervisors pushed for numbers that can be audited. My FYP advisor pushed for privacy and real-world data. Teammates from other majors pushed me to explain my ideas clearly. Clients like Atria's managed services customers reminded me that technology has to fix a real pain point for a real person. And the people being counted in a lab, or whose network is being watched, deserve systems that respect their privacy.</p>
+</div>
+<div class="refl" style="--ac:var(--amber)">
+<h3>Looking ahead</h3>
+<p>After graduating in May 2027, I want to work in offensive security consulting, penetration testing or DFIR, ideally with a Lebanese cybersecurity firm, while growing toward cloud security. My plan is CompTIA Security+ first, then AWS Solutions Architect Associate and later AWS Security Specialty. The FYP's second semester is my next chance to apply all of this: moving from a design to a working system tested in a real lab.</p>
+</div>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:var(--bg);padding:48px 0}
+footer a{color:var(--amber)}
+</style>
+<footer id="contact"><div class="w">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:yrk04@mail.aub.edu">yrk04@mail.aub.edu</a> (yrk04@mail.aub.edu)</p>
+<p>Beirut, Lebanon · Speaks Arabic and English</p>
+</div></footer>
+
+<script>
+{
+const esc=s=>s;
+const P=[
+{c:'var(--red)',t:'Security Incident Detection and Response backend',k:'Software Tools Lab (430L) · Fall 2026 · Team of 3',d:'A microservices backend for tracking security incidents. I owned the Users and Identity, Audit Logs and Notifications services, plus the shared authentication code. Teammates Mira Khalil and Leen Bechara owned incidents, reports, playbooks, assets, threats and vulnerabilities.',l:'Learned: designing service boundaries and shared auth so that three people can build in parallel without breaking each other’s work.'},
+{c:'var(--blue)',t:'Digital forensics investigation: Case 3',k:'EECE 503O DFIR · Fall 2026 · Team Theta',d:'Investigated a Windows disk image involving unauthorized access to confidential documents. As Member B, I handled document forensics and user attribution, cross-validating registry, file-system and user-activity artifacts. Defended the full case in a 60–70 minute live demo.',l:'Learned: every claim needs two independent sources, and you must understand the whole case, not just your own slice.'},
+{c:'var(--amber)',t:'OSCP-style boot2root CTF: Theta',k:'EECE 503G Ethical Hacking · with Lana Fattal and William Nader',d:'Compromised a vulnerable Ubuntu 16.04 machine through file-upload exploitation, credential discovery and lateral movement. Escalated to root via a writable Python script run as root. Wrote a full penetration-testing report.',l:'Learned: a structured methodology (enumerate, exploit, escalate, document) beats guessing.'},
+{c:'var(--green)',t:'10-year coronary heart disease risk prediction',k:'Machine learning research poster · under Dr. Mariette Awad',d:'Built an ExtraTrees classifier on PCA-reduced clinical features to predict 10-year CHD risk, reaching a ROC-AUC of 0.9898. Presented it as a research poster at AUB.',l:'Learned: evaluation choices matter as much as the model, a lesson that carried straight into my FYP.'},
+{c:'var(--red)',t:'Currency Exchange Platform',k:'Software engineering project',d:'A full-stack currency exchange platform with a Kotlin Android app, a React web client, and a Flask API on MySQL.',l:'Learned: keeping one API contract consistent across mobile and web clients.'},
+{c:'var(--blue)',t:'Factory digital twin and decision tool',k:'DCSN 200 Operations Management · Team of 5',d:'Modelled a partner clothing factory’s operations from owner data and built a decision tool to support production choices, using linear programming and operations-management methods.',l:'Learned: turning messy real-world data and stated assumptions into a model that a business owner can act on.'}
+];
+const H=[
+{c:'var(--green)',t:'FYP in an accelerator program',d:'Our thermal occupancy project was accepted into an accelerator program, with one-on-one sessions with the program advisor.'},
+{c:'var(--blue)',t:'Internship to part-time contract',d:'The Atria Solutions internship led to a part-time software developer contract with its managed services team (Sept 2026 – Aug 2027), including training on FortiSIEM, Wazuh and OpenCTI.'},
+{c:'var(--amber)',t:'Research poster at AUB',d:'Presented the 10-year CHD risk prediction model (ROC-AUC 0.9898) as a research poster under Dr. Mariette Awad.'},
+{c:'var(--red)',t:'Secretary, AUB Archery Club',d:'Handle club records and communication on the cabinet with the president, vice president and treasurer, including session registration.'},
+{c:'var(--green)',t:'IT work alongside studies',d:'Paid IT role at a school, managing day-to-day systems while completing my final year.'}
+];
+document.getElementById('pg').innerHTML=P.map(p=>`<div class="card" style="--c:${p.c}"><h3>${p.t}</h3><p class="k">${p.k}</p><p>${p.d}</p><p><i>${p.l}</i></p></div>`).join('');
+document.getElementById('hg').innerHTML=H.map(p=>`<div class="card" style="--c:${p.c}"><h3>${p.t}</h3><p>${p.d}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
